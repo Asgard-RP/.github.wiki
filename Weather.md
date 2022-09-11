@@ -1,18 +1,18 @@
-Name: EXTRASUNNY
-int: -1750463879
-uint: 2544503417
+|Name:|EXTRASUNNY|
+|int:|-1750463879|
+|uint:|2544503417|
 
-Name: CLEAR
-int: 916995460
-uint: 916995460
+|Name: CLEAR
+|int: 916995460
+|uint: 916995460
 
-Name: CLOUDS
-int: 821931868
-uint: 821931868
+|Name: CLOUDS
+|int: 821931868
+|uint: 821931868
 
-Name: SMOG
-int: 282916021
-uint: 282916021
+|Name: SMOG
+|int: 282916021
+|uint: 282916021
 
 Name: FOGGY
 int: -1368164796
